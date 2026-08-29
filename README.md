@@ -1,4 +1,4 @@
-roject Topic Brief: EduScale HCM (Tier 2/3 Talent Platform)
+Project Topic Brief: EduScale HCM (Tier 2/3 Talent Platform)
 1. Executive Summary & Problem Statement
 The Challenge: Tier 2 and Tier 3 academic institutions across developing regions struggle with acute faculty talent gaps, inefficient manual hiring workflows, and a lack of real-time operational oversight for adjunct or visiting staff.
 
